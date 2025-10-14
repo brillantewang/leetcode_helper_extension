@@ -43,7 +43,7 @@ status:
     echo ""
 
     # Check environment variables
-    echo "🔑 Environment Variables:"
+    echo "🔑 Environment Variables (these should be sourced from an .env file in this scripts directory):"
 
     if [ -n "${TO_EMAIL:-}" ]; then
         echo "✅ TO_EMAIL: $TO_EMAIL"
